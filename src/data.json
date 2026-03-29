@@ -1,0 +1,12 @@
+{
+  "channels": [
+    { "id": "1", "title": "Conteúdo Exclusivo #1", "description": "Vídeos incríveis dos bastidores", "date": "12/03/2026" },
+    { "id": "2", "title": "Ensaio Fotográfico", "description": "Ensaio completo na praia", "date": "13/03/2026" }
+  ],
+  "posts": [
+    { "id": "1", "channelId": "1", "text": "Bem-vindos ao meu primeiro conteúdo VIP! Espero que gostem 🔥", "timestamp": 1710000000000 },
+    { "id": "2", "channelId": "2", "text": "Olha só esse ensaio incrível que fizemos ontem!", "timestamp": 1710500000000 }
+  ],
+  "models": [],
+  "users": []
+}
